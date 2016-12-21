@@ -47,11 +47,17 @@ Use the filter editor provided with this software. Start it as follows:
 
       java -jar blast-filter-tool-5.0.0.jar -e
 
-The first time you start the Filter Editor, you'll notice that it provides some sample filters. You can adapt them or create new ones to meet your requirements. 
+The first time you start the Filter Editor, you'll notice that it provides some sample filters, such as follows:
 
-It is also worth noting that all your filters are automatically saved by the software, so that you never loose them (storage path is: \<your\_home\_directory\>/.bft_filter).
+[[https://github.com/pgdurand/BLAST-Filter-Tool/blob/master/doc/Blast-Filter-Manager.png]]
 
-When done, look at the bottom of the Editor Main Frame: you'll see the path to the file containg the filter, and you're going to use it as follows.
+From the FilterManager, you can adapt them or create new ones to meet your requirements. For instance, here is the FilterEditor editing the filter selected on the previous snapshot:
+
+[[https://github.com/pgdurand/BLAST-Filter-Tool/blob/master/doc/Blast-Filter-Editor.png]]
+
+It is worth noting that all your filters are automatically saved by the software, so that you never loose them (storage path is: \<your\_home\_directory\>/.bft_filter).
+
+When done, look at the bottom of the FilterManager frame: you'll see the path to the file containg the filter. For instance, considering the FilterManager frame's bottom showed above, you can see: '-f /Users/pdurand/.bft_filter/filter9.xml'; this is the argument line fragment to use on the command line to apply that filter to your BLAST results. Let's see how to do that for real...
 
 ###How to filter a result?
 
