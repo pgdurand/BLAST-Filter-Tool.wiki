@@ -1,4 +1,4 @@
-##The user manual
+## The user manual
 
 BLAST Filter Tool (BFT) is a very easy-to-use command line tool. Its general use is as follows:
 
@@ -21,13 +21,13 @@ So, first of all, you need two "things" to use BFT:
 * a filter
 * a BLAST result file (XML format)
 
-###What is a filter?
+### What is a filter?
 
 A filter is made of some rules, each of them being on constraint applied on the data contains in a BLAST result file. 
 
 For instance, a BLAST file provides scores, e-values, hit definitions, alignment lengths, etc. Using BFT, you can create specific contraints to retain only hits satisfying these criteria.
 
-###What is a BLAST XML result file?
+### What is a BLAST XML result file?
 
 BFT is capable of reading legacy NCBI XML file. This is the result file you can create when using the following argument of BLAST+:
 
@@ -41,7 +41,7 @@ And for those of you that are using [PLAST](http://plast.inria.fr/), use this ar
 
     -m 4
 
-###How to create a filter?
+### How to create a filter?
 
 Use the filter editor provided with this software. Start it as follows:
 
@@ -59,7 +59,7 @@ It is worth noting that all your filters are automatically saved by the software
 
 When done, look at the bottom of the FilterManager frame: you'll see the path to the file containg the filter. For instance, considering the FilterManager frame's bottom showed above, you can see: '-f /Users/pdurand/.bft_filter/filter9.xml'; this is the argument line fragment to use on the command line to apply that filter to your BLAST results. Let's see how to do that for real...
 
-###How to filter a result?
+### How to filter a result?
 
 On the revious step, you've created a Filter that is stored in some file. Now, you use that filter file as follows:
 
@@ -76,7 +76,7 @@ In this example, BFT stores the result in the new file called  \<blast\_xml\_fil
 
 *Notice:* when a filter does not retain any hits, no result file is created.
 
-###How to filter several results?
+### How to filter several results?
 
 Of course, you could use procedure 'C' to setup a shell script when you have to process several BLAST results. 
 
@@ -107,13 +107,13 @@ will only process all files matching 'blast*.xml' in directory 'my_results'.
 
 All filtered results are saved in a file having a name made of the original BLAST file name suffixed with '_filtered'. When using '-d', you cannot use  option '-o'.
    
-###How to turn off verbose mode?
+### How to turn off verbose mode?
 
 By default, the tool tells you what it does. Use this argument to turn off verbose mode:
 
       ...   -n
 
-###Make a test!
+### Make a test!
 
 So, let's make a try with test data. 
 
@@ -134,7 +134,7 @@ Now, start a job:
 
 And you'll have a file called 'out.xml': the results of the filtering of 'blastp.xml'.
 
-###Memory (RAM) issues
+### Memory (RAM) issues
 
 BLAST XML file can be very huge. So, you could have to request the Java Virtual Machine to play with more memory using well known JVM arguments: -Xmx and -Xms.
 
